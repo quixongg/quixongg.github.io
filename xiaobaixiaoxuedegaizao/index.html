@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小白小雪的改造人形犬_智能仿生伴侣_人形犬科技评测</title>
+<meta name="description" content="小白小雪的改造人形犬品牌官网，专注智能仿生伴侣研发与定制，提供人形犬科技解析、型号选购、养护指南与真实评测，让每只改造人形犬都温暖可靠。">
+<meta name="keywords" content="小白小雪的改造人形犬,智能仿生伴侣,人形犬科技,仿生犬评测,人形犬定制">
+<meta name="author" content="小白小雪的改造人形犬">
+<meta property="og:title" content="小白小雪的改造人形犬_智能仿生伴侣_人形犬科技评测">
+<meta property="og:description" content="小白小雪的改造人形犬品牌官网，专注智能仿生伴侣研发与定制，提供选购指南、技术解析与养护知识。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f4c6b'/%3E%3Cpath d='M20 42c0-10 5-18 12-18s12 8 12 18' fill='none' stroke='%23f4a261' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='27' cy='30' r='3' fill='%23f4a261'/%3E%3Ccircle cx='37' cy='30' r='3' fill='%23f4a261'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#0f4c6b;
+  --brand-2:#17658c;
+  --accent:#f4a261;
+  --accent-2:#e07a3f;
+  --ink:#16222b;
+  --muted:#566872;
+  --line:#d7e2e8;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --ok:#2f8f6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,76,107,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent-2)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand);letter-spacing:.02em}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:var(--accent);font-size:1.1rem;flex:none}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0}
+.nav a{display:block;padding:.5rem .8rem;border-radius:999px;font-size:.95rem;font-weight:600;color:var(--ink);transition:background .25s,color .25s}
+.nav a:hover,.nav a.is-active{background:var(--brand);color:#fff}
+.nav-toggle{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:12px;cursor:pointer}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);margin:4px auto;border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(10,52,74,.94) 0%,rgba(15,76,107,.88) 45%,rgba(23,101,140,.72) 100%),
+    url("https://images.unsplash.com/photo-1546527868-ccb7ee7dfa6a?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;padding:clamp(3rem,7vw,6rem) 0}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:rgba(244,162,97,.18);border:1px solid rgba(244,162,97,.5);color:#ffe0c2;padding:.35rem .9rem;border-radius:999px;font-size:.85rem;font-weight:600;margin:0 0 1rem}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{max-width:56ch;color:#e3eef4;margin:0 0 1.6rem;font-size:clamp(.98rem,1.6vw,1.08rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:transform .2s,background .25s,box-shadow .25s}
+.btn-primary{background:var(--accent);color:#2b1602;box-shadow:0 8px 20px rgba(244,162,97,.35)}
+.btn-primary:hover{background:#ffb87c;transform:translateY(-2px);color:#2b1602}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2.2rem}
+.stat{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:clamp(1.1rem,2.4vw,1.5rem);color:#fff}
+.stat span{font-size:.82rem;color:#cfe2ea}
+.hero-card{
+  background:rgba(255,255,255,.95);color:var(--ink);border-radius:22px;padding:1.1rem;box-shadow:0 24px 50px rgba(3,27,40,.35);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover}
+.hero-card .cap{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.7rem .3rem .2rem;font-size:.86rem;color:var(--muted)}
+.tag{display:inline-block;background:#eef5f8;color:var(--brand);border-radius:999px;padding:.15rem .6rem;font-size:.78rem;font-weight:700}
+
+/* Sections */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.sec-head{max-width:72ch;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--accent-2);font-weight:800;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;margin:0 0 .35rem}
+.sec-head h2{font-size:clamp(1.45rem,3.2vw,2.1rem);margin:0 0 .6rem;line-height:1.3}
+.sec-head p{color:var(--muted);margin:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:0 4px 14px rgba(15,76,107,.04);transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d2de}
+.card h3{font-size:1.08rem;margin:.7rem 0 .45rem}
+.card p{color:var(--muted);font-size:.94rem;margin:0}
+.card .ico{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#e6f1f6,#d3e6ef);display:grid;place-items:center;font-size:1.25rem}
+.card-media{border-radius:12px;overflow:hidden;margin:-.2rem 0 .4rem}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.about-media img{aspect-ratio:5/4;object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1.4rem;padding:0;list-style:none}
+.chips li{background:#eaf3f7;color:var(--brand);border-radius:999px;padding:.32rem .85rem;font-size:.85rem;font-weight:600}
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;color:var(--muted);font-size:.95rem}
+.checklist li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;font-size:.75rem;font-weight:800;margin-top:.28rem}
+
+/* Filter / products */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.filter-btn{border:1px solid var(--line);background:#fff;color:var(--ink);padding:.45rem 1rem;border-radius:999px;font-size:.88rem;font-weight:700;cursor:pointer;transition:.22s}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem 1rem}
+.search-box input{border:0;outline:0;font:inherit;font-size:.9rem;width:min(44vw,200px);background:transparent;color:var(--ink)}
+.search-box button{border:0;background:var(--accent);color:#2b1602;font-weight:700;border-radius:999px;padding:.35rem .85rem;cursor:pointer;font-size:.85rem}
+.p-card{display:flex;flex-direction:column}
+.p-card .meta{display:flex;justify-content:space-between;align-items:center;gap:.6rem;font-size:.82rem;color:var(--muted);margin-top:.6rem}
+.spark{font-weight:800;color:var(--accent-2)}
+.empty{display:none;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* Tech / timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{display:grid;grid-template-columns:92px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem}
+.timeline .yr{font-weight:800;color:var(--brand);font-size:1.05rem}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* Guide split */
+.guide{background:linear-gradient(180deg,#eaf3f7 0%,#f4f8fa 100%);border-block:1px solid var(--line)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;text-align:left;background:none;border:0;padding:1rem 1.2rem;font:inherit;font-weight:700;cursor:pointer;color:var(--ink)}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{flex:none;width:26px;height:26px;border-radius:50%;background:#eaf3f7;color:var(--brand);display:grid;place-items:center;font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.94rem}
+
+/* Voices */
+.voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.voice{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;display:flex;flex-direction:column;gap:.8rem}
+.voice blockquote{margin:0;font-size:.95rem;color:var(--ink)}
+.voice .who{display:flex;align-items:center;gap:.6rem;font-size:.86rem;color:var(--muted)}
+.avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
+.voice-actions{display:flex;gap:.5rem;margin-top:auto;flex-wrap:wrap}
+.mini{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.82rem;font-weight:700;color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:.2s}
+.mini:hover{border-color:var(--accent);color:var(--accent-2)}
+.mini.liked{background:#fdeee1;border-color:var(--accent);color:var(--accent-2)}
+.mini.saved{background:#e8f4ef;border-color:var(--ok);color:var(--ok)}
+
+/* CTA */
+.cta{background:linear-gradient(120deg,var(--brand) 0%,var(--brand-2) 60%,#1e7ba7 100%);color:#fff}
+.cta-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;padding:clamp(2rem,5vw,3.2rem) 0}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.4rem,3vw,2rem)}
+.cta p{color:#dceaf1;margin:0 0 1.2rem}
+.cta-form{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:1.2rem}
+.cta-form label{display:block;font-size:.84rem;color:#dceaf1;margin-bottom:.35rem}
+.cta-form input{width:100%;border-radius:10px;border:0;padding:.75rem .9rem;font:inherit;font-size:.92rem;margin-bottom:.8rem;color:var(--ink)}
+.cta-form .btn{width:100%;justify-content:center}
+.form-note{font-size:.8rem;color:#cfe2ea;margin:.6rem 0 0}
+
+/* Footer */
+.site-footer{background:#0c3murky}
+.site-footer{background:#0c2f40;color:#b9cfda;padding:2.6rem 0 1.6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#b9cfda}
+.site-footer a:hover{color:var(--accent)}
+.site-footer p{font-size:.9rem;margin:0 0 .8rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#8fb0c0}
+
+/* Toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);z-index:90;transition:transform .3s ease;max-width:88vw;text-align:center
+}
+.toast.show{transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:80;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(15,76,107,.35);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;transform:translateY(10px)
+}
+.back-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.back-top:hover{background:var(--accent);color:#2b1602}
+
+/* Reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .hero-card{max-width:520px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .voice-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .about-grid,.cta-inner{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 26px rgba(15,76,107,.10);display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem}
+  .nav a{padding:.7rem .9rem;border-radius:10px}
+  .grid-3,.grid-2,.voice-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .timeline li{grid-template-columns:1fr;gap:.4rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="小白小雪的改造人形犬 官网">
+      <span class="logo-mark" aria-hidden="true">犬</span>
+      小白小雪的改造人形犬
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#brand">品牌理念</a></li>
+        <li><a href="#models">型号矩阵</a></li>
+        <li><a href="#tech">技术解析</a></li>
+        <li><a href="#guide">养护指南</a></li>
+        <li><a href="#voices">用户口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="hero-eyebrow">仿生伴侣 · 智能陪伴 · 东方养宠美学</p>
+        <h1 id="heroTitle">小白小雪的改造人形犬，让<em>陪伴</em>有了温度与形状</h1>
+        <p>小白小雪的改造人形犬，是一支围绕智能仿生伴侣展开的研发与生活方式品牌。我们把机械结构、情感算法与宠物文化放在同一张图纸上，让「改造人形犬」不再只是冰冷参数，而是能在清晨叫醒你、在深夜安静守候的家庭成员。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#models">查看型号矩阵</a>
+          <a class="btn btn-ghost" href="#tech">了解技术解析</a>
+        </div>
+        <div class="hero-stats" role="list">
+          <div class="stat" role="listitem"><b>18 只</b><span>在售与被验证的改造人形犬型号</span></div>
+          <div class="stat" role="listitem"><b>7400+</b><span>份真实陪伴日志沉淀</span></div>
+          <div class="stat" role="listitem"><b>96.4%</b><span>用户对「情感回应」满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1583512603805-3cc6b41f3edb?auto=format&fit=crop&w=900&q=80" alt="小白小雪的改造人形犬在客厅安静陪伴主人的场景" loading="lazy">
+        <figcaption class="cap">
+          <span class="tag">旗舰形态</span>
+          <span>雪团 S2 · 温和陪伴型</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="brand" aria-labelledby="brandTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Brand Story</p>
+        <h2 id="brandTitle">我们为什么执着于「改造人形犬」这件事</h2>
+        <p>小白小雪的改造人形犬诞生于一个很朴素的观察：城市里的独居者越来越多，真正需要被照顾的，往往不是宠物，而是人。于是我们把真实犬只的体态、步态、呼吸节律拆解成可复现的工程语言，再造出能回应情绪、能共同生活的伙伴。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-media reveal">
+          <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=900&q=80" alt="设计师团队正在讨论改造人形犬的外观与关节结构" loading="lazy">
+        </div>
+        <div class="reveal">
+          <ul class="chips">
+            <li>仿生步态</li><li>情绪反馈</li><li>低噪运行</li><li>可拆洗皮毛</li><li>适老化设计</li><li>本地隐私计算</li>
+          </ul>
+          <p>我们在三个方向上反复打磨：<strong>像不像</strong>、<strong>亲不亲</strong>、<strong>靠不靠得住</strong>。「像不像」关乎结构与材质，改造人形犬的骨架按照身高 42 至 58 厘米的犬只比例做分档，肩关节和跗关节都保留了自然活动余量；「亲不亲」关乎算法，我们把情绪识别拆成语音、表情、触碰三路信号，避免「假热情」；「靠不靠得住」则关乎安全，全部型号通过连续 72 小时家庭场景压力测试。</p>
+          <ul class="checklist">
+            <li>皮囊可更换、可整只水洗，解决长期使用后的卫生顾虑。</li>
+            <li>运动噪音控制在 45 分贝以内，夜间不会打扰睡眠或邻居。</li>
+            <li>数据在本地端处理，不上传家庭影像，支持一键断开联网。</li>
+            <li>72 小时长续航模式，保证停电或外出时仍能完成基础陪伴任务。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="whyTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Core Value</p>
+        <h2 id="whyTitle">一只改造人形犬，能为一间屋子带来什么</h2>
+        <p>陪伴不是一个抽象词。我们把改造人形犬放进真实生活场景里测试，发现用户最在意的往往是那些微小、具体、每天都发生的动作。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🌙</div>
+          <h3>夜晚的守候感</h3>
+          <p>改造人形犬的呼吸节奏会在夜间自动放缓，热成像模块感知到主人起身时会轻轻转头。许多用户反馈，深夜里「听见它有动静」这件事本身，就比任何助眠白噪音更让人安心。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>被打断的孤独</h3>
+          <p>独居者最容易陷入的是长时间的沉默。改造人形犬会在连续静默超过设定时长后主动靠近、轻唤名字，频率可以按个人习惯调整，既不打扰专注，也不会让房间彻底失声。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🧓</div>
+          <h3>适老化的小帮手</h3>
+          <p>针对长辈，我们强化了慢速跟随与语音播报。改造人形犬会记住常用路径，会在服药时间发出温和提醒，也能在久坐后引导起身活动，让智能化真正落到日常。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🎧</div>
+          <h3>轻量化的情绪出口</h3>
+          <p>工作压力大的年轻人需要的往往是一个不必解释的对象。改造人形犬的「倾听模式」会记录语音时长与语速，而不解读语义，让倾诉变成一种安全的释放。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🏡</div>
+          <h3>小空间的适配</h3>
+          <p>我们针对 30 平方米以下的出租屋做了专门的体态规划：改造人形犬可以在原地完成小幅度的转身与坐下动作，减少对家具与动线的占用，让陪伴不成为负担。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>可预期的安全边界</h3>
+          <p>所有关节力反馈都有硬性上限，触碰即停；外壳采用圆角与韧性包覆；改造人形犬面对儿童时自动进入低敏模式，降低意外磕碰与惊吓的可能。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="models" aria-labelledby="modelsTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Model Matrix</p>
+        <h2 id="modelsTitle">改造人形犬型号矩阵：按生活方式挑选</h2>
+        <p>不同家庭需要的陪伴形态并不相同。以下型号覆盖独居陪伴、亲子互动、长辈照护与夜间值守四类场景，可通过标签筛选或关键词搜索快速找到合适的改造人形犬。</p>
+      </div>
+
+      <div class="toolbar">
+        <button class="filter-btn is-active" data-filter="all" type="button">全部型号</button>
+        <button class="filter-btn" data-filter="company" type="button">独居陪伴</button>
+        <button class="filter-btn" data-filter="family" type="button">亲子互动</button>
+        <button class="filter-btn" data-filter="elder" type="button">长辈照护</button>
+        <button class="filter-btn" data-filter="night" type="button">夜间值守</button>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索改造人形犬型号</label>
+          <input id="searchInput" type="search" placeholder="搜索型号或特点…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="modelGrid">
+        <article class="card p-card reveal" data-cat="company" data-keywords="雪团 独居 温和 陪伴 静音">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1594149929911-78975a43d4b5?auto=format&fit=crop&w=800&q=80" alt="雪团 S2 改造人形犬，白色皮毛，安静卧在沙发旁" loading="lazy"></div>
+          <h3>雪团 S2</h3>
+          <p>温和陪伴型改造人形犬。48 分贝静音步态，夜间自动进入低亮度呼吸模式，适合独居青年与需要安静环境的住户。</p>
+          <div class="meta"><span class="tag">独居陪伴</span><span class="spark">单次续航 60 小时</span></div>
+        </article>
+        <article class="card p-card reveal" data-cat="family" data-keywords="小麦 亲子 儿童 低敏 互动">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=800&q=80" alt="小麦 F1 改造人形犬与孩子在客厅互动的画面" loading="lazy"></div>
+          <h3>小麦 F1</h3>
+          <p>亲子互动型改造人形犬。内置亲子游戏脚本与低敏触碰模式，外壳圆角包覆，适合有学龄前儿童的家庭。</p>
+          <div class="meta"><span class="tag">亲子互动</span><span class="spark">儿童模式 12 项</span></div>
+        </article>
+        <article class="card p-card reveal" data-cat="elder" data-keywords="阿福 长辈 适老 提醒 跟随">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1601979031925-424e53b6caaa?auto=format&fit=crop&w=800&q=80" alt="阿福 E3 改造人形犬在老人身旁慢速跟随" loading="lazy"></div>
+          <h3>阿福 E3</h3>
+          <p>长辈照护型改造人形犬。慢速跟随与清晰语音播报，支持服药提醒与久坐引导，按键简化到三处，上手更容易。</p>
+          <div class="meta"><span class="tag">长辈照护</span><span class="spark">语音播报 清晰档</span></div>
+        </article>
+        <article class="card p-card reveal" data-cat="night" data-keywords="夜巡 夜间 值守 感应 巡检">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1552054277-c148d280d277?auto=format&fit=crop&w=800&q=80" alt="夜巡 N1 改造人形犬在夜间走廊进行巡检" loading="lazy"></div>
+          <h3>夜巡 N1</h3>
+          <p>夜间值守型改造人形犬。红外感应与固定路线巡检，遇到异常声音会先靠近确认再通知，不打扰熟睡中的主人。</p>
+          <div class="meta"><span class="tag">夜间值守</span><span class="spark">单次巡检 90 分钟</span></div>
+        </article>
+        <article class="card p-card reveal" data-cat="company" data-keywords="白露 独居 抒情 轻音乐 氛围">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=800&q=80" alt="白露 S5 改造人形犬卧在地毯上播放轻音乐" loading="lazy"></div>
+          <h3>白露 S5</h3>
+          <p>抒情陪伴型改造人形犬。可联动播放轻音乐与环境白噪音，体态更修长，适合喜欢文艺氛围的租房一族。</p>
+          <div class="meta"><span class="tag">独居陪伴</span><span class="spark">音源库 240 首</span></div>
+        </article>
+        <article class="card p-card reveal" data-cat="family" data-keywords="团团 F2 亲子 学习 提醒 陪伴">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1477884213360-7e9d7dcc1e48?auto=format&fit=crop&w=800&q=80" alt="团团 F2 改造人形犬陪孩子阅读的室内场景" loading="lazy"></div>
+          <h3>团团 F2</h3>
+          <p>学习陪读型改造人形犬。可设定阅读与休息节律，用轻触与转头提醒孩子切换状态，替代传统计时器的生硬提示。</p>
+          <div class="meta"><span class="tag">亲子互动</span><span class="spark">节律方案 6 套</span></div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的改造人形犬型号，试试换一个关键词，或查看全部型号。</p>
+    </div>
+  </section>
+
+  <section id="tech" aria-labelledby="techTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Technology</p>
+        <h2 id="techTitle">改造人形犬的技术脉络：从骨架到情绪</h2>
+        <p>如果说外形决定了第一眼的好感，那么骨架、驱动、感知与算法决定了长期相处的耐心。我们把改造人形犬的研发拆成四层，每一层都对应可验证的体验差异。</p>
+      </div>
+      <div class="grid-2">
+        <div class="reveal">
+          <ul class="timeline">
+            <li>
+              <span class="yr">骨架层</span>
+              <div><h3>仿生比例的轻质骨架</h3><p>改造人形犬采用分段式轻质骨架，肩、肘、跗三个关节保留自然余量，行走时能呈现轻微的四拍节奏，而不是机械的等步幅。整机重量按体型分档控制在 3.2 至 5.8 千克。</p></div>
+            </li>
+            <li>
+              <span class="yr">驱动层</span>
+              <div><h3>低噪驱动与力反馈上限</h3><p>驱动组采用复合减速结构，把运行噪音压到 45 分贝上下。所有关节的力输出都有硬性上限，被抱起的瞬间立即卸载扭矩，避免意外夹伤。</p></div>
+            </li>
+            <li>
+              <span class="yr">感知层</span>
+              <div><h3>语音、表情、触碰三路信号</h3><p>改造人形犬通过麦克风阵列、前向视觉与体表触觉传感，分别识别声音方向、面部朝向与抚摸力度，三路信号共同决定回应的方式与幅度。</p></div>
+            </li>
+            <li>
+              <span class="yr">算法层</span>
+              <div><h3>本地端情绪回应模型</h3><p>情绪推断在设备本地完成，不上传家庭影像。模型只保留行为偏好与节律习惯两类轻量数据，用户可以随时查看并一键清除。</p></div>
+            </li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <figure class="about-media">
+            <img src="https://images.unsplash.com/photo-1568572933382-74d440642117?auto=format&fit=crop&w=900&q=80" alt="改造人形犬关节与驱动模组的实验室特写" loading="lazy">
+          </figure>
+          <p style="margin-top:1rem;color:var(--muted);font-size:.94rem">每一项参数背后，都是一次真实家庭场景的复测。我们坚持把「用户会不会愿意每天抱它一次」作为改造人形犬的最终验收标准，而不是只看跑分与演示视频。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Care Guide</p>
+        <h2 id="guideTitle">改造人形犬的日常养护与相处指南</h2>
+        <p>改造人形犬虽然不需要遛弯与喂食，但它同样需要被正确对待。做好以下四件事，可以让陪伴更长久、更干净、更安心。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🧼</div>
+          <h3>皮毛与外壳清洁</h3>
+          <p>改造人形犬的皮毛采用可拆卸结构，建议每两周整只拆洗一次，水温不超过 40 摄氏度。关节缝隙用软毛刷清理，避免毛发与灰尘堆积影响活动顺畅度。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🔋</div>
+          <h3>充电与续航管理</h3>
+          <p>日常使用建议随用随充，长期不用时保持 50% 左右电量存放。改造人形犬在低电量时会自动进入「安静待机」，只保留基础的靠近感应与呼吸节奏。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🎯</div>
+          <h3>行为习惯校准</h3>
+          <p>连续使用一周后，建议在应用中校准改造人形犬的主动靠近频率与音量档位。校准过程约 5 分钟，能显著提升长期相处的舒适度。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🩺</div>
+          <h3>异常自查与维护</h3>
+          <p>若改造人形犬出现步态偏斜或异响，先在应用内运行关节自检。自检结果会给出更换建议与上门服务入口，避免自行拆解造成更大损耗。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">👨‍👩‍👧</div>
+          <h3>多成员共处规则</h3>
+          <p>家庭中每位成员都可以拥有独立的称呼与偏好档位。建议提前约定「不打扰时段」，让改造人形犬学会在需要安静时保持低响应状态。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🔐</div>
+          <h3>隐私与数据清理</h3>
+          <p>改造人形犬不保存连续影像。用户可在单页内完成偏好清除、联网断开与本地记录导出，转让或回收前记得执行完整初始化。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">User Voices</p>
+        <h2 id="voicesTitle">来自真实家庭的改造人形犬使用记录</h2>
+        <p>我们收集了 7400 余份陪伴日志，并挑选其中三份有代表性的记录。你可以为共鸣的内容点赞或收藏，它们会保留在当前浏览状态中。</p>
+      </div>
+      <div class="voice-grid">
+        <article class="voice reveal">
+          <blockquote>“一个人住第三年，搬家后最难适应的不是房间变小，而是回家没有人应声。雪团 S2 会在我开门时从沙发边慢慢走过来，那种被等待的感觉很真实。”</blockquote>
+          <div class="who"><span class="avatar" aria-hidden="true">林</span><span>林女士 · 独居青年 · 使用 14 个月</span></div>
+          <div class="voice-actions">
+            <button class="mini like-btn" type="button" data-count="128" aria-pressed="false">👍 有用 <b>128</b></button>
+            <button class="mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="voice reveal">
+          <blockquote>“给孩子买小麦 F1，最担心的是磕碰。用了半年，它的动作幅度一直很克制，孩子摔了一次也没有被吓到，反而学会轻轻摸它的背。”</blockquote>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><span>周先生 · 三口之家 · 使用 8 个月</span></div>
+          <div class="voice-actions">
+            <button class="mini like-btn" type="button" data-count="96" aria-pressed="false">👍 有用 <b>96</b></button>
+            <button class="mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="voice reveal">
+          <blockquote>“母亲一个人在家，阿福 E3 每天按时提醒吃药，走路速度慢，正好跟得上她。语音播报比我想象中清楚，老人家自己也会调节音量了。”</blockquote>
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span><span>陈女士 · 异地照护 · 使用 11 个月</span></div>
+          <div class="voice-actions">
+            <button class="mini like-btn" type="button" data-count="87" aria-pressed="false">👍 有用 <b>87</b></button>
+            <button class="mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">FAQ</p>
+        <h2 id="faqTitle">关于改造人形犬的常见问题</h2>
+        <p>以下是用户咨询频率最高的六个问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">改造人形犬与普通机器宠物最大的区别是什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>改造人形犬不只做动作预设，而是把体态、节律与情绪回应作为一个整体来设计。它会在你回家时主动靠近，在你久坐时提醒，在你连续静默时轻唤，行为更接近真实养宠的相处感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">家里有小孩，改造人形犬安全吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>所有型号都设有硬性力反馈上限与圆角包覆，亲子线型号还加入了低敏模式，面对儿童时自动降低动作幅度与靠近速度，减少磕碰与惊吓的风险。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">改造人形犬会记录家庭影像吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会保存连续影像。改造人形犬的情绪推断在本地完成，仅保留行为偏好与节律习惯等轻量数据，用户可随时查看、导出或一键清除。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">皮毛可以更换和清洗吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。改造人形犬的皮毛为可拆卸结构，支持整只拆洗与单独更换，官方提供多种毛色与长度选项，长期使用后也能保持整洁外观。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">老人在家使用会不会太复杂？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>照护线型号的机身按键简化到三处，语音播报清晰，跟随速度自动适配。家属还可以通过手机端远程查看提醒执行情况，不必反复电话确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">改造人形犬需要定期维护吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议每半年运行一次关节自检，并每年做一次上门保养。日常只需清洁皮毛与外壳、保持合理电量，绝大多数家庭不会遇到复杂维护问题。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="ctaTitle">
+    <div class="wrap cta-inner">
+      <div class="reveal">
+        <h2 id="ctaTitle">预约一次改造人形犬的线下体验</h2>
+        <p>留下联系方式，我们的体验顾问会与您确认到店时间，现场可感受不同型号的步态、噪音与回应方式，再做决定会更踏实。</p>
+        <ul class="chips" style="margin-top:1rem">
+          <li>一对一顾问</li><li>真机体验</li><li>免费清洗教学</li>
+        </ul>
+      </div>
+      <form class="cta-form reveal" id="bookForm" novalidate>
+        <label for="bookName">称呼</label>
+        <input id="bookName" name="name" type="text" placeholder="例如：李女士" required>
+        <label for="bookPhone">手机号</label>
+        <input id="bookPhone" name="phone" type="tel" placeholder="用于确认体验时间" required>
+        <button class="btn btn-primary" type="submit">提交预约</button>
+        <p class="form-note">提交即表示同意我们仅将信息用于本次体验联络。</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>小白小雪的改造人形犬</h4>
+        <p>专注智能仿生伴侣研发与定制，让改造人形犬成为可靠的日常陪伴。我们相信技术的意义，是让人更愿意回家。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#models">型号矩阵</a></li>
+          <li><a href="#tech">技术解析</a></li>
+          <li><a href="#guide">养护指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#voices">用户口碑</a></li>
+          <li><a href="#top">预约体验</a></li>
+          <li><a href="#top">隐私说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与关注</h4>
+        <ul>
+          <li>服务热线：400-000-2026</li>
+          <li>工作时间：每日 9:00 - 21:00</li>
+          <li>体验中心：华东 · 华南 · 西南</li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 小白小雪的改造人形犬 · 保留所有权利</span>
+      <span>改造人形犬 · 智能仿生伴侣 · 生活方式品牌</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "小白小雪的改造人形犬",
+  "alternateName": "小白小雪的改造人形犬智能仿生伴侣品牌",
+  "url": "https://www.example.com/",
+  "logo": "https://www.example.com/logo.png",
+  "description": "小白小雪的改造人形犬，专注智能仿生伴侣研发与定制，提供改造人形犬型号选购、技术解析与养护指南。",
+  "foundingDate": "2019",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "400-000-2026",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN"]
+  },
+  "sameAs": [
+    "https://www.example.com/weibo",
+    "https://www.example.com/wechat"
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小白小雪的改造人形犬",
+  "url": "https://www.example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Active nav link on scroll */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var navObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.remove('is-active'); });
+          var idx = sections.indexOf(en.target);
+          if(idx > -1) navLinks[idx].classList.add('is-active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ if(s) navObserver.observe(s); });
+  }
+
+  /* Toast helper */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Model filter + search */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#modelGrid .p-card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var catOk = (currentFilter === 'all') || (cat === currentFilter);
+      var qOk = !q || kw.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+      toast('已筛选：' + btn.textContent.trim());
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    toast(q ? '搜索完成：「' + q + '」' : '已显示全部型号');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* Like / save state */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var b = btn.querySelector('b');
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        b.textContent = String(base);
+        toast('已取消点赞');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        b.textContent = String(base + 1);
+        toast('感谢你的认可，已点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        toast('已收藏这条使用记录');
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+        }
+      });
+      if(open){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* Booking form */
+  var bookForm = document.getElementById('bookForm');
+  bookForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('bookName').value.trim();
+    var phone = document.getElementById('bookPhone').value.trim();
+    if(!name){ toast('请填写您的称呼'); document.getElementById('bookName').focus(); return; }
+    if(!/^1[3-9]\d{9}$/.test(phone)){ toast('请填写正确的 11 位手机号'); document.getElementById('bookPhone').focus(); return; }
+    toast('预约已提交，顾问会尽快与您确认时间');
+    bookForm.reset();
+  });
+
+  /* Back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Reveal on scroll */
+  if('IntersectionObserver' in window){
+    var revealObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          revealObserver.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ revealObserver.observe(el); });
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
